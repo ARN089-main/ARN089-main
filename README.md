@@ -1,36 +1,65 @@
-# Hi, I'm ADARSH! 👋
-<a href="https://www.linkedin.com/in/adarshranjannayak/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# Hi, I'm Adarsh Ranjan Nayak 👋
 
-I am a passionate B.Tech Computer Science student at JK Lakshmipat University, driven by a deep curiosity for technology. My journey in computer science has led me to explore various domains, ultimately sparking a strong interest in cybersecurity. I am eager to transition into this field, aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst, where I can apply my skills to safeguard digital assets and combat cyber threats.
+**Aspiring SOC Analyst (L1)** · B.Tech in Computer Science and Engineering, JK Lakshmipat University (2025) · Bangalore, India
 
+I'm getting ready for SOC work by doing it: I collect logs in a SIEM, write detections mapped to MITRE ATT&CK,
+attack my own lab and investigate what happened, start to finish. Before that, I spent six months doing VAPT as a
+cybersecurity intern.
 
+**Open to:** SOC Analyst, Security Analyst and NOC roles, and cybersecurity internships, in Bangalore, anywhere in
+India, or remote. I can join immediately and I'm open to 24x7 rotational shifts.
 
-![ARN089-main's Stats](https://github-readme-stats.vercel.app/api?username=ARN089-main&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+<a href="https://www.linkedin.com/in/adarshranjannayak/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
+## Featured projects
 
-## 🏆 TryHackMe Badge
+### [Home SOC Lab](https://github.com/ARN089-main/soclab): Splunk detection engineering and incident response
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/arn089.png" alt="Your Image Badge" />
+`Splunk` `SPL` `Docker` `Sysmon` `MITRE ATT&CK` `Python`
 
+- A SOC lab in Docker. A Linux server sends its logs to Splunk through a Universal Forwarder, and an attacker
+  box runs a scripted intrusion against it.
+- 11 detections mapped to MITRE ATT&CK. All 5 Linux alerts fired 96 seconds after the attacker's first successful login.
+- An incident report following NIST SP 800-61, with a timeline, IOCs, the ATT&CK mapping and 8 detection gaps, each with a fix.
+- In 20,465 Windows Sysmon and Security events, the Windows rules found Mimikatz reading LSASS memory, an LSASS dump
+  and a backdoor user created over WMI.
+- A live Windows 11 VM sends its own Sysmon, Security and PowerShell logs to Splunk.
 
+### [BOLA Demo](https://github.com/ARN089-main/bola-demo): Broken Object Level Authorization, step by step
 
+`OWASP API Security Top 10` `HTML` `JavaScript` · [Try it live](https://arn089-main.github.io/bola-demo/)
 
-## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,docker,bash,git,github,ai,kali,linux,php,sublime,ubuntu)](https://skillicons.dev)
+- An interactive page that teaches OWASP API1:2023: change one ID in a request and watch the server return
+  someone else's data.
+- Six steps, from a token that refuses edits to six common fixes, each tested against every user and order.
 
-## 🌱 Currently Exploring
+## Experience
 
-- 🛡️ Interning at OKCL (Odisha Knowledge Corporation Ltd.) as a Cybersecurity Intern
-  - Utilizing tools like Burp Suite, Nikto, Nmap, SpiderFoot, SQLMap, Metasploit, Wireshark, and more to conduct Vulnerability Assessment and Penetration Testing (VAPT).
-  - Creating detailed VAPT reports to document findings and security gaps.
-  - Collaborating with the development team to formulate resolution steps and effectively mitigate vulnerabilities.
+**Cyber Security Intern**, Odisha Knowledge Corporation Limited, Bhubaneswar · Jan 2025 – Jun 2025
 
+- Did a vulnerability assessment and penetration test (VAPT) of the organization's HRMS ERP system and found CSRF,
+  SSL POODLE and exposed database services.
+- Used Nmap, OWASP ZAP, Metasploit and Linux tools, and wrote technical reports and executive summaries.
 
+## Skills
 
-## 📬 Get in Touch
+- **SIEM and detection:** Splunk (SPL, dashboards, scheduled alerts, Universal Forwarder), MITRE ATT&CK, alert triage, log analysis
+- **Logs:** Sysmon, Windows Security and PowerShell event logs, Linux auth, syslog and cron logs
+- **Incident response:** NIST SP 800-61, finding IOCs, building timelines, phishing analysis
+- **Offensive security:** VAPT, web application security, Burp Suite, Nmap, OWASP ZAP, Metasploit, Wireshark
+- **Platforms and code:** Linux, Docker, Git, Python, Bash, SQL
+- **Networking:** TCP/IP, DNS, HTTP/HTTPS, firewalls
 
-- Connect with me on [Twitter](https://x.com/ARN089_)
+[![Skills](https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,bash,python,git,github)](https://skillicons.dev)
 
-Thanks for stopping by! Let's connect and explore the fascinating world of technology together. 🚀
+## Certifications and training
 
+- Google Cybersecurity Professional Certificate (in progress)
+- TryHackMe Hacker Holidays 2026 (August 2026)
+- Computer Communications, Coursera
 
+<img src="https://tryhackme-badges.s3.amazonaws.com/arn089.png" alt="TryHackMe badge" />
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/adarshranjannayak/) · [X (Twitter)](https://x.com/ARN089_)
