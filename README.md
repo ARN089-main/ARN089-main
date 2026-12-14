@@ -33,6 +33,16 @@ India, or remote. I can join immediately and I'm open to 24x7 rotational shifts.
   someone else's data.
 - Six steps, from a token that refuses edits to six common fixes, each tested against every user and order.
 
+### [API Pentest of OWASP crAPI](https://github.com/ARN089-main/api-pentest): black-box API security testing (in progress)
+
+`OWASP API Security Top 10` `Burp Suite` `Docker` `CVSS 3.1`
+
+- A black-box penetration test of OWASP crAPI, an intentionally vulnerable car-services platform built from REST
+  microservices, running in a local Docker lab.
+- Each finding gets an OWASP API Security Top 10 (2023) category, a CVSS 3.1 score and a fix, in a client-style report.
+- Planned: a Python script that automates BOLA testing with two user accounts.
+- Status: the lab and report templates are ready; findings will be added as testing progresses.
+
 ## Experience
 
 **Cyber Security Intern**, Odisha Knowledge Corporation Limited, Bhubaneswar · Jan 2025 – Jun 2025
